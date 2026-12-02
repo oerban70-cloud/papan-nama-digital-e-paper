@@ -7,7 +7,7 @@ walau listrik dicabut, jadi ESP32 boleh tidur nyenyak (deep sleep) dan
 baterai awet berbulan-bulan.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/iWwB1FA3RI4
 
 ## Cara kerja — dari HP sampai ke layar
 
